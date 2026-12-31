@@ -40,10 +40,18 @@ h1 span{display:inline-block;animation:drop .7s cubic-bezier(.2,1.4,.4,1) backwa
 .who p{max-width:36em}.who b{font-size:19px}
 @media(max-width:760px){.who{grid-template-columns:minmax(0,1fr)}.stage{height:44svh}h1{font-size:30vw}nav .w{gap:16px}}
 </style>
-<nav aria-label="주요 메뉴"><div class="w"><a href="#webtoon">웹툰 콘티</a><a href="#shorts">숏폼</a><a href="#animation">애니메이션</a><a href="#career">경력</a><button id="motion" type="button" aria-pressed="false">움직임 끄기</button></div><div id="bar"><i></i></div></nav>
+<nav aria-label="주요 메뉴"><div class="w"><a href="#career">경력</a><a href="#webtoon">웹툰 콘티</a><a href="#shorts">숏폼</a><a href="#animation">애니메이션</a><button id="motion" type="button" aria-pressed="false">움직임 끄기</button></div><div id="bar"><i></i></div></nav>
 <header id="top"><div class="stage"><video id="heroVideo" src="hero.mp4" poster="img/hero.jpg" autoplay muted loop playsinline aria-label="극지고 애니매틱 중 자동차가 공중제비를 돌아 학생 뒤로 떨어지는 장면"></video>
 <div class="lens" id="lens" aria-hidden="true"></div></div>
 <div class="w who"><h1 aria-label="양진형"><span>양</span><span>진</span><span>형</span></h1><div><p><b>스토리보드 · 웹툰 콘티 작가</b></p><p>작품의 본질을 살리되 쉽게 읽히는 화면을 만듭니다. 장르를 가리지 않고 웹툰 콘티를 그려 왔고, 지금은 애니메이션 스토리보드와 애니매틱까지 작업합니다.</p><p style="margin-top:8px"><a href="mailto:yj78615@naver.com">yj78615@naver.com</a></p></div></div></header>
+
+<style>
+.job{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:10px 40px;align-items:center;padding-block:20px}.job h4{font-size:21px}
+.track{height:18px;background:color-mix(in srgb,#fff 24%,transparent);position:relative}.track i{position:absolute;inset-block:0;background:var(--or);transform-origin:0 50%}.go .track i{animation:grow .9s cubic-bezier(.2,.9,.2,1) backwards}@keyframes grow{from{transform:scaleX(0)}}
+.tools{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:48px}@media(max-width:760px){.job,.tools{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="career" data-bg="7"><div class="w"><h2 class="cam">경력</h2><p style="margin:20px 0 16px;font-size:20px">총 4년 2개월</p><div id="jobs"><div class="job"><div><h4>주식회사 은하수</h4><p class="meta">컨텐츠팀 대리, 팀장</p><p>AI 애니메이션 제작 전반, 스토리보드</p></div><div><p style="margin-bottom:6px">2026.08 – 2026.12</p><div class="track"><i style="left:91.2%;width:8.8%"></i></div></div></div><div class="job"><div><h4>주식회사 스마트소프트</h4><p class="meta">코스모스테이지</p><p>3D 애니메이션 스토리보드, 연출</p></div><div><p style="margin-bottom:6px">2025.10 – 2026.04</p><div class="track"><i style="left:73.7%;width:12.3%"></i></div></div></div><div class="job"><div><h4>주식회사 탑코미디어</h4><p class="meta">스토리팀</p><p>노벨피아·네이버 시리즈 웹소설 원작의 각색과 그림 콘티</p></div><div><p style="margin-bottom:6px">2022.11 – 2025.05</p><div class="track"><i style="left:12.3%;width:54.4%"></i></div></div></div><div class="job"><div><h4>(주)탑코</h4><p class="meta">스토리팀</p><p>소설 원작 웹툰 각색과 그림 제작</p></div><div><p style="margin-bottom:6px">2022.04 – 2022.11</p><div class="track"><i style="left:0.0%;width:14.0%"></i></div></div></div></div>
+<div class="tools"><div><h4>작화·편집</h4><p>Clip Studio Paint, Photoshop, Premiere Pro</p></div><div><h4>프리비즈·AI 영상</h4><p>Blender, Higgsfield, Kling</p></div><div><h4>AI 도구</h4><p>Claude, ChatGPT</p></div></div></div></section>
 
 <style>
 .trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;padding-block:44px}.trio img{width:100%;border:2px solid var(--key);will-change:transform}
@@ -82,14 +90,6 @@ h1 span{display:inline-block;animation:drop .7s cubic-bezier(.2,1.4,.4,1) backwa
 <article class="work" data-bg="7"><div class="head"><div><h3>극지고</h3><p class="meta">스토리보드, 애니매틱</p></div><div><p>전학 첫날, 달려오는 차를 맨손으로 받아치는 학생을 만나는 액션 코미디 장면입니다. 달리 인과 차량 트래킹, 컷 안에서의 초 배분까지 콘티에 적었습니다.</p><div class="links"><a href="https://drive.google.com/file/d/1siEJyuVZZWW00w7qgId13Wh6tKyhg4To/view">스토리보드 PDF</a></div></div></div></article></div>
 <div class="w" data-bg="7" style="padding-bottom:clamp(56px,9vw,120px)"><div class="film"><video src="geuk.mp4" poster="img/poster.jpg" controls preload="none" playsinline aria-label="극지고 애니매틱 전체, 1분 14초"></video></div>
 <div class="belt" tabindex="0" role="region" aria-label="극지고 스토리보드 원본, 옆으로 넘겨 보기"><img src="img/geuk3.jpg" alt="극지고 콘티 3쪽" loading="lazy"><img src="img/geuk5.jpg" alt="극지고 콘티 5쪽" loading="lazy"><img src="img/geuk6.jpg" alt="극지고 콘티 6쪽" loading="lazy"><img src="img/geuk7.jpg" alt="극지고 콘티 7쪽" loading="lazy"><img src="img/geuk8.jpg" alt="극지고 콘티 8쪽" loading="lazy"><img src="img/geuk9.jpg" alt="극지고 콘티 9쪽" loading="lazy"></div></div></section>
-
-<style>
-.job{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:10px 40px;align-items:center;padding-block:20px}.job h4{font-size:21px}
-.track{height:18px;background:color-mix(in srgb,#fff 24%,transparent);position:relative}.track i{position:absolute;inset-block:0;background:var(--or);transform-origin:0 50%}.go .track i{animation:grow .9s cubic-bezier(.2,.9,.2,1) backwards}@keyframes grow{from{transform:scaleX(0)}}
-.tools{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:48px}@media(max-width:760px){.job,.tools{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section id="career" data-bg="7"><div class="w"><h2 class="cam">경력</h2><p style="margin:20px 0 16px;font-size:20px">총 4년 2개월</p><div id="jobs"><div class="job"><div><h4>주식회사 은하수</h4><p class="meta">컨텐츠팀 대리, 팀장</p><p>AI 애니메이션 제작 전반, 스토리보드</p></div><div><p style="margin-bottom:6px">2026.08 – 2026.12</p><div class="track"><i style="left:91.2%;width:8.8%"></i></div></div></div><div class="job"><div><h4>주식회사 스마트소프트</h4><p class="meta">코스모스테이지</p><p>3D 애니메이션 스토리보드, 연출</p></div><div><p style="margin-bottom:6px">2025.10 – 2026.04</p><div class="track"><i style="left:73.7%;width:12.3%"></i></div></div></div><div class="job"><div><h4>주식회사 탑코미디어</h4><p class="meta">스토리팀</p><p>노벨피아·네이버 시리즈 웹소설 원작의 각색과 그림 콘티</p></div><div><p style="margin-bottom:6px">2022.11 – 2025.05</p><div class="track"><i style="left:12.3%;width:54.4%"></i></div></div></div><div class="job"><div><h4>(주)탑코</h4><p class="meta">스토리팀</p><p>소설 원작 웹툰 각색과 그림 제작</p></div><div><p style="margin-bottom:6px">2022.04 – 2022.11</p><div class="track"><i style="left:0.0%;width:14.0%"></i></div></div></div></div>
-<div class="tools"><div><h4>작화·편집</h4><p>Clip Studio Paint, Photoshop, Premiere Pro</p></div><div><h4>프리비즈·AI 영상</h4><p>Blender, Higgsfield, Kling</p></div><div><h4>AI 도구</h4><p>Claude, ChatGPT</p></div></div></div></section>
 
 <script>
 {
